@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>News Portal - Home</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- =====================================================
+         TOP HEADER START
+    ====================================================== -->
+
+    <div class="top-header bg-dark text-white py-2">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Contact Information -->
+                <div class="col-md-6">
+                    <div class="top-contact">
+                        <span class="me-3">
+                            <i class="fa-solid fa-envelope me-1"></i>
+                            newsportal@gmail.com
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-phone me-1"></i>
+                            +880 1234-567890
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="col-md-6">
+                    <div class="social-links text-md-end mt-2 mt-md-0">
+
+                        <a href="#" class="text-white me-3">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" class="text-white me-3">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+
+                        <a href="#" class="text-white me-3">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="#" class="text-white">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================
+         TOP HEADER END
+    ====================================================== -->
+
+
+    <!-- =====================================================
+         LOGO / DATE SECTION START
+    ====================================================== -->
+
+    <div class="logo-section py-3 bg-white">
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <!-- Logo -->
+                <div class="col-md-6 text-center text-md-start">
+
+                    <a href="index.html" class="text-decoration-none">
+
+                        <h1 class="news-logo mb-0">
+                            <span>NEWS</span> PORTAL
+                        </h1>
+
+                        <p class="mb-0 text-muted">
+                            সত্যের সাথে, মানুষের পাশে
+                        </p>
+
+                    </a>
+
+                </div>
+
+                <!-- Date Time -->
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+
+                    <div class="date-box">
+
+                        <i class="fa-regular fa-calendar-days me-2"></i>
+
+                        <span id="currentDate">
+                            Loading Date...
+                        </span>
+
+                        <span class="mx-2">|</span>
+
+                        <i class="fa-regular fa-clock me-2"></i>
+
+                        <span id="currentTime">
+                            Loading Time...
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- =====================================================
+         LOGO / DATE SECTION END
+    ====================================================== -->
+
+
+    <!-- =====================================================
+         NAVIGATION START
+    ====================================================== -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top">
+
+        <div class="container">
+
+            <!-- Mobile Logo -->
+            <a class="navbar-brand fw-bold d-lg-none" href="index.html">
+                NEWS PORTAL
+            </a>
+
+            <!-- Mobile Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <!-- Home -->
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            <i class="fa-solid fa-house me-1"></i>
+                            Home
+                        </a>
+                    </li>
+
+                    <!-- About -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            About
+                        </a>
+                    </li>
+
+
+                    <!-- Category Dropdown -->
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown">
+
+                            Category
+
+                        </a>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="category.html">
+                                    National
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="category.html">
+                                    Politics
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="category.html">
+                                    Sports
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="category.html">
+                                    Education
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="category.html">
+                                    Entertainment
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+
+                    <!-- Author -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="author.html">
+                            Author
+                        </a>
+                    </li>
+
+
+                    <!-- Contact -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+
+                    <!-- Login -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">
+
+                            <i class="fa-solid fa-right-to-bracket me-1"></i>
+
+                            Reporter Login
+
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- =====================================================
+         NAVIGATION END
+    ====================================================== -->
+
+
+    <!-- =====================================================
+         BREAKING NEWS START
+    ====================================================== -->
+
+    <section class="breaking-news">
+
+        <div class="container-fluid px-0">
+
+            <div class="breaking-wrapper">
+
+                <!-- Breaking Title -->
+                <div class="breaking-title">
+                    <i class="fa-solid fa-bolt me-2"></i>
+                    BREAKING NEWS
+                </div>
+
+
+                <!-- News Slider -->
+                <div class="breaking-content">
+
+                    <div class="breaking-slider">
+
+                        <div class="breaking-item">
+                            নতুন অর্থনৈতিক পরিকল্পনা ঘোষণা সরকারের
+                        </div>
+
+                        <div class="breaking-item">
+                            শিক্ষার্থীদের জন্য নতুন শিক্ষা কর্মসূচি ঘোষণা
+                        </div>
+
+                        <div class="breaking-item">
+                            জাতীয় দলের গুরুত্বপূর্ণ ম্যাচ আজ
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================================
+         BREAKING NEWS END
+    ====================================================== -->
+
+
+    <!-- =====================================================
+         LEAD NEWS SECTION START
+    ====================================================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- LEFT / LEAD NEWS -->
+                <div class="col-lg-7">
+
+                    <div class="lead-news">
+
+                        <div class="lead-image">
+
+                            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1000&q=80"
+                                class="img-fluid w-100" alt="Lead News">
+
+                        </div>
+
+                        <div class="lead-content">
+
+                            <span class="category-label">
+                                NATIONAL
+                            </span>
+
+                            <h2>
+                                দেশের উন্নয়নে নতুন পরিকল্পনা গ্রহণ,
+                                গুরুত্বপূর্ণ সিদ্ধান্ত সরকারের
+                            </h2>
+
+                            <p>
+                                দেশের বর্তমান পরিস্থিতি ও ভবিষ্যৎ উন্নয়নকে
+                                সামনে রেখে নতুন পরিকল্পনা গ্রহণ করেছে সরকার।
+                                বিস্তারিত থাকছে আমাদের বিশেষ প্রতিবেদনে।
+                            </p>
+
+                            <small class="text-muted">
+                                <i class="fa-regular fa-clock me-1"></i>
+                                2 Hours Ago
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT / FOUR NEWS -->
+                <div class="col-lg-5">
+
+                    <div class="row g-3">
+
+                        <!-- News 01 -->
+                        <div class="col-12">
+
+                            <div class="small-news d-flex">
+
+                                <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=500&q=80"
+                                    alt="News">
+
+                                <div class="small-news-content">
+
+                                    <span class="category-label">
+                                        POLITICS
+                                    </span>
+
+                                    <h5>
+                                        দেশের রাজনৈতিক অঙ্গনে নতুন আলোচনা
+                                    </h5>
+
+                                    <small>
+                                        1 Hour Ago
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- News 02 -->
+                        <div class="col-12">
+
+                            <div class="small-news d-flex">
+
+                                <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=500&q=80"
+                                    alt="Sports News">
+
+                                <div class="small-news-content">
+
+                                    <span class="category-label">
+                                        SPORTS
+                                    </span>
+
+                                    <h5>
+                                        দুর্দান্ত জয়ে সিরিজ শুরু করল জাতীয় দল
+                                    </h5>
+
+                                    <small>
+                                        2 Hours Ago
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- News 03 -->
+                        <div class="col-12">
+
+                            <div class="small-news d-flex">
+
+                                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=500&q=80"
+                                    alt="Education News">
+
+                                <div class="small-news-content">
+
+                                    <span class="category-label">
+                                        EDUCATION
+                                    </span>
+
+                                    <h5>
+                                        শিক্ষার্থীদের জন্য নতুন সুযোগ ঘোষণা
+                                    </h5>
+
+                                    <small>
+                                        3 Hours Ago
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- News 04 -->
+                        <div class="col-12">
+
+                            <div class="small-news d-flex">
+
+                                <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=500&q=80"
+                                    alt="Entertainment News">
+
+                                <div class="small-news-content">
+
+                                    <span class="category-label">
+                                        ENTERTAINMENT
+                                    </span>
+
+                                    <h5>
+                                        নতুন সিনেমা নিয়ে দর্শকদের মাঝে ব্যাপক আগ্রহ
+                                    </h5>
+
+                                    <small>
+                                        4 Hours Ago
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================================
+         LEAD NEWS SECTION END
+    ====================================================== -->
+
+
+    <!-- =====================================================
+         LATEST NEWS SECTION START
+    ====================================================== -->
+
+    <section class="news-section bg-light py-5">
+
+        <div class="container">
+
+            <!-- Section Heading -->
+            <div class="section-heading mb-4">
+
+                <h2>
+                    <span>Latest</span> News
+                </h2>
+
+                <div class="heading-line"></div>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <!-- Card 01 -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card news-card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=700&q=80"
+                            class="card-img-top" alt="Latest News">
+
+                        <div class="card-body">
+
+                            <span class="category-label">
+                                NATIONAL
+                            </span>
+
+                            <h5 class="card-title">
+                                দেশের বিভিন্ন স্থানে উন্নয়নমূলক কাজ চলছে
+                            </h5>
+
+                            <p class="card-text">
+                                দেশের বিভিন্ন অঞ্চলে নতুন উন্নয়ন প্রকল্প
+                                বাস্তবায়নের কাজ চলছে।
+                            </p>
+
+                            <a href="category.html" class="read-more">
+                                Read More
+                                <i class="fa-solid fa-arrow-right ms-1"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card 02 -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card news-card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=700&q=80"
+                            class="card-img-top" alt="Latest News">
+
+                        <div class="card-body">
+
+                            <span class="category-label">
+                                POLITICS
+                            </span>
+
+                            <h5 class="card-title">
+                                রাজনৈতিক নেতাদের গুরুত্বপূর্ণ বৈঠক অনুষ্ঠিত
+                            </h5>
+
+                            <p class="card-text">
+                                দেশের সাম্প্রতিক বিষয় নিয়ে রাজনৈতিক নেতারা
+                                গুরুত্বপূর্ণ বৈঠক করেছেন।
+                            </p>
+
+                            <a href="category.html" class="read-more">
+                                Read More
+                                <i class="fa-solid fa-arrow-right ms-1"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card 03 -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card news-card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=700&q=80"
+                            class="card-img-top" alt="Sports News">
+
+                        <div class="card-body">
+
+                            <span class="category-label">
+                                SPORTS
+                            </span>
+
+                            <h5 class="card-title">
+                                আন্তর্জাতিক প্রতিযোগিতায় বড় সাফল্য
+                            </h5>
+
+                            <p class="card-text">
+                                আন্তর্জাতিক প্রতিযোগিতায় দেশের খেলোয়াড়রা
+                                দারুণ সাফল্য অর্জন করেছেন।
+                            </p>
+
+                            <a href="category.html" class="read-more">
+                                Read More
+                                <i class="fa-solid fa-arrow-right ms-1"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card 04 -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card news-card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80"
+                            class="card-img-top" alt="Education">
+
+                        <div class="card-body">
+
+                            <span class="category-label">
+                                EDUCATION
+                            </span>
+
+                            <h5 class="card-title">
+                                শিক্ষা প্রতিষ্ঠানে নতুন উদ্যোগ
+                            </h5>
+
+                            <p class="card-text">
+                                শিক্ষার মান উন্নয়নে বিভিন্ন শিক্ষা প্রতিষ্ঠানে
+                                নতুন উদ্যোগ নেওয়া হয়েছে।
+                            </p>
+
+                            <a href="category.html" class="read-more">
+                                Read More
+                                <i class="fa-solid fa-arrow-right ms-1"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card 05 -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card news-card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=80"
+                            class="card-img-top" alt="Entertainment">
+
+                        <div class="card-body">
+
+                            <span class="category-label">
+                                ENTERTAINMENT
+                            </span>
+
+                            <h5 class="card-title">
+                                নতুন সিনেমা মুক্তি পাচ্ছে শিগগিরই
+                            </h5>
+
+                            <p class="card-text">
+                                জনপ্রিয় তারকাদের নতুন সিনেমা নিয়ে
+                                দর্শকদের মধ্যে ব্যাপক আগ্রহ দেখা যাচ্ছে।
+                            </p>
+
+                            <a href="category.html" class="read-more">
+                                Read More
+                                <i class="fa-solid fa-arrow-right ms-1"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card 06 -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card news-card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=80"
+                            class="card-img-top" alt="Business">
+
+                        <div class="card-body">
+
+                            <span class="category-label">
+                                BUSINESS
+                            </span>
+
+                            <h5 class="card-title">
+                                ব্যবসা-বাণিজ্যে নতুন সম্ভাবনা তৈরি
+                            </h5>
+
+                            <p class="card-text">
+                                দেশের ব্যবসা-বাণিজ্যে নতুন সম্ভাবনা
+                                তৈরি হয়েছে বলে জানিয়েছেন বিশেষজ্ঞরা।
+                            </p>
+
+                            <a href="category.html" class="read-more">
+                                Read More
+                                <i class="fa-solid fa-arrow-right ms-1"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================================
+         LATEST NEWS SECTION END
+    ====================================================== -->
+
+
+    <!-- =====================================================
+         NATIONAL NEWS SECTION START
+    ====================================================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="section-heading mb-4">
+
+                <h2>
+                    <span>National</span> News
+                </h2>
+
+                <div class="heading-line"></div>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <!-- Main National News -->
+                <div class="col-lg-6">
+
+                    <div class="national-main">
+
+                        <img src="https://images.unsplash.com/photo-1523731407965-2430cd12f5e4?auto=format&fit=crop&w=900&q=80"
+                            class="img-fluid" alt="National News">
+
+                        <div class="national-content">
+
+                            <span class="category-label">
+                                NATIONAL
+                            </span>
+
+                            <h3>
+                                দেশের মানুষের জীবনযাত্রার মান উন্নয়নে
+                                নতুন উদ্যোগ
+                            </h3>
+
+                            <p>
+                                দেশের মানুষের জীবনযাত্রার মান উন্নয়নে
+                                বিভিন্ন পরিকল্পনা বাস্তবায়ন করা হচ্ছে।
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- National Cards -->
+                <div class="col-lg-6">
+
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+
+                            <div class="card news-card h-100">
+
+                                <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=600&q=80"
+                                    class="card-img-top" alt="News">
+
+                                <div class="card-body">
+
+                                    <h5 class="card-title">
+                                        নতুন প্রকল্পের কাজ শুরু
+                                    </h5>
+
+                                    <p class="card-text">
+                                        দেশের বিভিন্ন এলাকায় নতুন প্রকল্প
+                                        বাস্তবায়নের উদ্যোগ নেওয়া হয়েছে।
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-6">
+
+                            <div class="card news-card h-100">
+
+                                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80"
+                                    class="card-img-top" alt="News">
+
+                                <div class="card-body">
+
+                                    <h5 class="card-title">
+                                        গুরুত্বপূর্ণ সিদ্ধান্ত ঘোষণা
+                                    </h5>
+
+                                    <p class="card-text">
+                                        জনগণের স্বার্থে গুরুত্বপূর্ণ
+                                        সিদ্ধান্ত ঘোষণা করা হয়েছে।
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================================
+         NATIONAL NEWS SECTION END
+    ====================================================== -->
+
+
+    <!-- =====================================================
+         EDUCATION NEWS SECTION START
+    ====================================================== -->
+
+    <section class="education-section bg-light py-5">
+
+        <div class="container">
+
+            <div class="section-heading mb-4">
+
+                <h2>
+                    <span>Education</span> News
+                </h2>
+
+                <div class="heading-line"></div>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <!-- Education Card 01 -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card news-card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=80"
+                            class="card-img-top" alt="Education">
+
+                        <div class="card-body">
+
+                            <span class="category-label">
+                                EDUCATION
+                            </span>
+
+                            <h5 class="card-title">
+                                বিশ্ববিদ্যালয়ে নতুন শিক্ষা কার্যক্রম
+                            </h5>
+
+                            <p class="card-text">
+                                শিক্ষার্থীদের দক্ষতা বৃদ্ধির জন্য
+                                নতুন কার্যক্রম চালু করা হয়েছে।
+                            </p>
+
+                            <a href="category.html" class="read-more">
+                                Read More
+                                <i class="fa-solid fa-arrow-right ms-1"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Education Card 02 -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card news-card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=700&q=80"
+                            class="card-img-top" alt="Education">
+
+                        <div class="card-body">
+
+                            <span class="category-label">
+                                EDUCATION
+                            </span>
+
+                            <h5 class="card-title">
+                                শিক্ষার্থীদের জন্য বৃত্তির সুযোগ
+                            </h5>
+
+                            <p class="card-text">
+                                মেধাবী শিক্ষার্থীদের জন্য নতুন
+                                বৃত্তির সুযোগ তৈরি হয়েছে।
+                            </p>
+
+                            <a href="category.html" class="read-more">
+                                Read More
+                                <i class="fa-solid fa-arrow-right ms-1"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Education Card 03 -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card news-card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80"
+                            class="card-img-top" alt="Education">
+
+                        <div class="card-body">
+
+                            <span class="category-label">
+                                EDUCATION
+                            </span>
+
+                            <h5 class="card-title">
+                                শিক্ষা ব্যবস্থায় ডিজিটাল প্রযুক্তির ব্যবহার
+                            </h5>
+
+                            <p class="card-text">
+                                আধুনিক প্রযুক্তির মাধ্যমে শিক্ষা ব্যবস্থাকে
+                                আরও উন্নত করার উদ্যোগ নেওয়া হয়েছে।
+                            </p>
+
+                            <a href="category.html" class="read-more">
+                                Read More
+                                <i class="fa-solid fa-arrow-right ms-1"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================================
+         EDUCATION NEWS SECTION END
+    ====================================================== -->
+
+
+    <!-- =====================================================
+         BIG FOOTER START
+    ====================================================== -->
+
+    <footer class="big-footer bg-dark text-white pt-5">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- About -->
+                <div class="col-md-6 col-lg-4">
+
+                    <h3 class="footer-title">
+                        NEWS PORTAL
+                    </h3>
+
+                    <p>
+                        NEWS PORTAL একটি নির্ভরযোগ্য অনলাইন সংবাদ মাধ্যম।
+                        দেশ ও বিশ্বের সর্বশেষ সংবাদ দ্রুত পাঠকের কাছে
+                        পৌঁছে দেওয়াই আমাদের লক্ষ্য।
+                    </p>
+
+                    <div class="footer-social">
+
+                        <a href="#">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Important Links -->
+                <div class="col-md-6 col-lg-2">
+
+                    <h4 class="footer-title">
+                        Important
+                    </h4>
+
+                    <ul class="footer-links">
+
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li>
+                            <a href="about.html">About</a>
+                        </li>
+
+                        <li>
+                            <a href="category.html">Category</a>
+                        </li>
+
+                        <li>
+                            <a href="author.html">Author</a>
+                        </li>
+
+                        <li>
+                            <a href="contact.html">Contact</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Categories -->
+                <div class="col-md-6 col-lg-3">
+
+                    <h4 class="footer-title">
+                        Categories
+                    </h4>
+
+                    <ul class="footer-links">
+
+                        <li>
+                            <a href="category.html">National</a>
+                        </li>
+
+                        <li>
+                            <a href="category.html">Politics</a>
+                        </li>
+
+                        <li>
+                            <a href="category.html">Sports</a>
+                        </li>
+
+                        <li>
+                            <a href="category.html">Education</a>
+                        </li>
+
+                        <li>
+                            <a href="category.html">Entertainment</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Contact -->
+                <div class="col-md-6 col-lg-3">
+
+                    <h4 class="footer-title">
+                        Contact Us
+                    </h4>
+
+                    <p>
+                        <i class="fa-solid fa-location-dot me-2"></i>
+                        Dhaka, Bangladesh
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-phone me-2"></i>
+                        +880 1234-567890
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-envelope me-2"></i>
+                        newsportal@gmail.com
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Bottom Footer -->
+        <div class="footer-bottom border-top border-secondary mt-5">
+
+            <div class="container">
+
+                <div class="row py-3">
+
+                    <div class="col-md-6 text-center text-md-start">
+
+                        <p class="mb-0">
+                            © 2026 NEWS PORTAL. All Rights Reserved.
+                        </p>
+
+                    </div>
+
+                    <div class="col-md-6 text-center text-md-end">
+
+                        <p class="mb-0">
+                            Designed & Developed with
+                            <i class="fa-solid fa-heart text-danger"></i>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- =====================================================
+         BIG FOOTER END
+    ====================================================== -->
+
+
+    <!-- =====================================================
+         jQuery
+    ====================================================== -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+
+    <!-- =====================================================
+         Bootstrap JS
+    ====================================================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- =====================================================
+         External JavaScript
+    ====================================================== -->
+
+    <script src="js/script.js"></script>
+
+
+    <!-- =====================================================
+         DATE & TIME JAVASCRIPT
+    ====================================================== -->
+
+    <script>
+
+        function updateDateTime() {
+
+            const now = new Date();
+
+            // Date
+            const dateOptions = {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            };
+
+            const currentDate = now.toLocaleDateString(
+                "en-BD",
+                dateOptions
+            );
+
+
+            // Time
+            const currentTime = now.toLocaleTimeString(
+                "en-BD",
+                {
+                    hour: "2-digit",
+                    minute: "2-digit",
+                    second: "2-digit"
+                }
+            );
+
+
+            document.getElementById("currentDate").innerText =
+                currentDate;
+
+            document.getElementById("currentTime").innerText =
+                currentTime;
+
+        }
+
+
+        updateDateTime();
+
+        setInterval(updateDateTime, 1000);
+
+
+    </script>
+
+
+    <!-- =====================================================
+         BREAKING NEWS SLIDER
+    ====================================================== -->
+
+    <script>
+
+        $(document).ready(function () {
+
+            let currentNews = 0;
+
+            const newsItems = $(".breaking-item");
+
+            newsItems.hide();
+
+            newsItems.eq(currentNews).show();
+
+
+            setInterval(function () {
+
+                newsItems.eq(currentNews).fadeOut(400);
+
+                currentNews++;
+
+                if (currentNews >= newsItems.length) {
+                    currentNews = 0;
+                }
+
+                newsItems.eq(currentNews).fadeIn(400);
+
+            }, 3000);
+
+        });
+
+    </script>
+
+
+</body>
+
+</html>

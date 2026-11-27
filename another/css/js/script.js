@@ -1,0 +1,3 @@
+function updateDateTime(){const el=document.getElementById('dateTime');if(!el)return;const now=new Date();const date=now.toLocaleDateString('en-GB',{weekday:'long',day:'2-digit',month:'long',year:'numeric'});const time=now.toLocaleTimeString('en-US',{hour:'2-digit',minute:'2-digit',second:'2-digit'});el.textContent=date+' | '+time+' | Dhaka';}updateDateTime();setInterval(updateDateTime,1000);
+function handleLogin(e){e.preventDefault();alert('Login submitted successfully. This demo form is ready for backend integration.');return false}
+function handleContact(e){e.preventDefault();alert('Thank you! Your message has been submitted successfully.');e.target.reset();return false}
